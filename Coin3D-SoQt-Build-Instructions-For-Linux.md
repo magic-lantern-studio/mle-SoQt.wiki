@@ -4,11 +4,11 @@ This page describes how to build Coin 3D SoQt for the Ubuntu 14.04 LTS operating
 
 - [Build Dependencies](#build-dependencies)
   * [Qt Installation](#qt-installation)
-  * [Coin3D Installation](#coin3d-installation)
+  * [Coin3D Installation](#coin-3d-installation)
 - [Download the Source](#download-the-source)
 - [Configure the Build Directory](#configure-the-build-directory)
 - [Build the SoQt Library](#build-the-soqt-library)
-- [Install the SoQt Library)(#install-the-soqt-library)
+- [Install the SoQt Library](#install-the-soqt-library)
 
 -----
 
