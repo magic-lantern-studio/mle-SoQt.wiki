@@ -1,8 +1,8 @@
-# Welcome to Coin3D-SoQt!
+# Welcome to mle-SoQt!
 
-Coin3D-SoQt is a Qt GUI library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. It is API compatible with Open Inventor 2.1.
+mle-SoQt is a Qt GUI library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. mle-SoQt is derived from SoQt v1.5.0 with modifications made to support the WizzerWorks Magic Lantern projects.
 
-Coin3D-SoQt is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
+mle-SoQt is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
 
 ## Coin3D Licensing
 
@@ -17,9 +17,10 @@ This project was created to provide a working version of SoQt that is compatible
 This version of SoQt should work independently of Magic Lantern and may be used for projects that are not related to the Wizzer Works technology. The ***master*** branch is the original source obtained from the Bitbucket web site. Currently, no  modifications have been made to support Magic Lantern. 
 
 ## Build Environment
+
 This library is dependent on the [Coin3D](https://github.com/coin3d/Coin3D) project. Please build and install that project prior to building SoQt.
 
-To build Coin3D-SoQt, please use the following instructions:
+To build mle-SoQt, please use the following instructions:
 
 * [[Coin3D SoQt Build Instructions For Linux]]
 * [[Coin3D SoQt Build Instructions For Windows]]
