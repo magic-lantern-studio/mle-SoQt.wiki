@@ -34,7 +34,7 @@ export QTDIR=/usr/local/Trolltech/Qt-4.8.7
 The Coin 3D libraries and header files should be built and installed prior to following these instructions. See [Coin3D Build Instructions For Linux](https://github.com/coin3d/Coin3D/wiki/Coin3D-Build-Instructions-For-Linux) for details.
 
 ## Download the Source
-The Wizzer Works SoQt source code resides on Github (https://github.com/coin3d/Coin3D-SoQt). It is in a Git repository and the following command can be used to retrieve the source:
+The Wizzer Works SoQt source code resides on Github (https://github.com/coin3d/mlw-SoQt). It is in a Git repository and the following command can be used to retrieve the source:
 
 ~~~~
 git clone git@github.com:coin3d/mle-SoQt.git coin3d-soqt-code
