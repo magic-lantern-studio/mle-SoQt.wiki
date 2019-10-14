@@ -21,7 +21,7 @@ sudo apt-get install git g++ mesa-common-dev libglu1-mesa-dev freeglut3-dev auto
 
 ### Qt Installation
 
-SoQt works with Qt version 4.8.7. Download ***qt-everywhere-opensource-src-4.8.7.tar.gz*** from [Qt Downlaods](https://download.qt.io/official_releases/qt/4.8/4.8.7/). Build and installation instructions can be found at Qt's web site: [Qt Documentation](http://doc.qt.io/qt-4.8/install-x11.html).
+SoQt works with Qt version 4.8.7. Download ***qt-everywhere-opensource-src-4.8.7.tar.gz*** from [Qt Downlaods](https://download.qt.io/archive/qt/4.8/4.8.7/). Build and installation instructions can be found at Qt's web site: [Qt Documentation](http://doc.qt.io/qt-4.8/install-x11.html).
 
 After installing Qt v4.8.7, set the QTDIR environment variable:
 
