@@ -12,7 +12,7 @@ The old web site www.coin3d.org has been shut down, and all requests are redirec
 
 ## Wizzer Works Offering
 
-This project was created to provide a working version of SoQt that is compatible with the Wizzer Works Magic Lantern project. The Bitbucket source is currently broken and is not being maintained in a timely fashion.
+This project was created to provide a working version of SoQt that is compatible with the Wizzer Works Magic Lantern project. Future versions of Magic Lantern will target [soxt which is now hosted on Github](https://github.com/coin3d/soqt).
 
 This version of SoQt should work independently of Magic Lantern and may be used for projects that are not related to the Wizzer Works technology. The ***master*** branch is the original source obtained from the Bitbucket web site. Currently, no  modifications have been made to support Magic Lantern. 
 
