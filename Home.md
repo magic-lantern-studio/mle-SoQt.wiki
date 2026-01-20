@@ -3,6 +3,7 @@
 >[!Note]
 >
 > This project is no longer supported and will soon be removed from this organization.
+> Please see the https://github.com/magic-lantern-studio/SoQt project instead for current support for this library.
 
 mle-SoQt is a Qt GUI library for Coin3D, a high-level, retained-mode toolkit for effective 3D graphics development. mle-SoQt is derived from SoQt v1.5.0 with modifications made to support the WizzerWorks Magic Lantern projects.
 
