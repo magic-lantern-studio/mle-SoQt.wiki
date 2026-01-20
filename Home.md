@@ -1,6 +1,6 @@
 # Welcome to mle-SoQt!
 
->![Note]
+>[!Note]
 >
 > This project is no longer supported and will soon be removed from this organization.
 
